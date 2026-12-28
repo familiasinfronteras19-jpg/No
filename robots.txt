@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://familiasinfronteras19-jpg.github.io/jasiweb/sitemap.xml
+Sitemap: https://familiasinfronteras19-jpg.github.io/No/sitemap.xml
